@@ -1,6 +1,6 @@
 ### Basics
 * Starting with an existing project
-  * [clone](./clone.md#git-clone)
+  * [clone](clone#git-clone)
 * config: defaults, aliases and other useful stuff
 * HEAD: where I am
 * checkout: load other version of the project
