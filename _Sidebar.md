@@ -1,14 +1,14 @@
 ### Basics
 * Starting with an existing project
   * [clone](clone#git-clone)
-* config: defaults, aliases and other useful stuff
-* HEAD: where I am
-* checkout: load other version of the project
+* Where I am and moving around
+  * [HEAD](head#head)
+  * [checkout](head#checkout)
 * branch: create a new branch
 * log: check history
 * commit: create a new version
 * push: publish my changes
-
+* config: defaults, aliases and other useful stuff
 
 ### Standard workflow
 * update project: fetch vs pull and warnings

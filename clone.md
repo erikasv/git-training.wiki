@@ -13,13 +13,13 @@ To set up your account to use SSH follow these instructions: https://help.github
 
 To learn more about accepted URL syntaxes on git go to: https://git-scm.com/docs/git-clone#URLS.
 
-This command will create a folder with the repository name and the version of [HEAD](TODO_link_to_HEAD_page) on the remote (usually master).
+This command will create a folder with the repository name and the version of [HEAD](head#head) on the remote (usually branch master).
 
 Example: `git clone https://github.com/erikasv/git-training.git`
 
 ## Options
 
-* `-b` or `--branch` to choose the branch to point the local [HEAD](TODO_link_to_HEAD_page)
+* `-b` or `--branch` to choose the branch to point the local [HEAD](head#head)
 
   **Example**: The default branch on this repo is *master*, to clone in develop: `git clone -b develop https://github.com/erikasv/git-training.git`
 
