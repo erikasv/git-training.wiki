@@ -85,4 +85,16 @@ A - B - C - D
           HEAD
 ```
 
-You can checkout to commit 'B' with `git checkout B` or `git checkout HEAD^^`
+You can checkout to commit 'B' with one of the following:
+* `git checkout B`
+* `git checkout HEAD^^`
+* `git checkout HEAD~2`
+
+# Branch
+
+git branch
+git checkout -b
+git branch -d
+git branch -m
+git push <remote> :<branch>
+

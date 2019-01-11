@@ -1,10 +1,10 @@
 ### Basics
 * Starting with an existing project
   * [clone](clone#git-clone)
-* Where I am and moving around
+* Moving around
   * [HEAD](head#head)
   * [checkout](head#checkout)
-* branch: create a new branch
+  * [branch](head#branch)
 * log: check history
 * commit: create a new version
 * push: publish my changes
